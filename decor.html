@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joy in a Box | Décor Collection</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="main-header">
+  <div class="header-container">
+    <div class="logo-center">
+      <a href="index.html" class="logo-link">Joy in a Box</a>
+    </div>
+    <div class="top-icons">
+      <a href="#" aria-label="Account"><i class="fas fa-user-circle"></i></a>
+      <a href="#" aria-label="Favourites"><i class="fas fa-heart"></i></a>
+      <a href="#" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+    </div>
+  </div>
+  <nav class="navbar">
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="decor.html">Décor <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown-content">
+          <li><a href="#wall-art">Wall Art</a></li>
+          <li><a href="#vases">Vases & Bowls</a></li>
+          <li><a href="#candles">Scented Candles</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="madetoorder.html">Made‑To‑Order <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown-content">
+          <li><a href="madetoorder.html">Custom Furniture</a></li>
+          <li><a href="madetoorder.html">Personalized Textiles</a></li>
+        </ul>
+      </li>
+      <li><a href="fluff.html">Fluff & Snuggles</a></li>
+      <li><a href="contact.html">Contact / About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="page">
+    <div class="hero-banner" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/decor-hero.jpg');">
+      <div class="hero-text">
+        <h1>Décor Collection</h1>
+        <p>Elevate your space with timeless elegance</p>
+      </div>
+    </div>
+
+    <div id="wall-art" class="product-grid">
+      <div class="product-card">
+        <img src="images/abstract-canvas.jpg" alt="Abstract Canvas Art">
+        <h3>Abstract Canvas Art</h3>
+        <p>Minimalist modern artwork</p>
+        <div class="price">M1290</div>
+      </div>
+      <div class="product-card">
+        <img src="images/botanical-print.jpg" alt="Botanical Print Set">
+        <h3>Botanical Print Set</h3>
+        <p>Set of 3 framed prints</p>
+        <div class="price">M890</div>
+      </div>
+      <div class="product-card">
+        <img src="images/textile-hanging.jpg" alt="Textile Wall Hanging">
+        <h3>Textile Wall Hanging</h3>
+        <p>Handwoven cotton</p>
+        <div class="price">M750</div>
+      </div>
+    </div>
+
+    <div id="vases" class="product-grid">
+      <div class="product-card">
+        <img src="images/ceramic-vase.jpg" alt="Ceramic Vase">
+        <h3>Hand-thrown Ceramic Vase</h3>
+        <p>Glazed finish, organic shape</p>
+        <div class="price">M580</div>
+      </div>
+      <div class="product-card">
+        <img src="images/glass-bowl.jpg" alt="Glass Bowl">
+        <h3>Ribbed Glass Bowl</h3>
+        <p>Perfect for centerpieces</p>
+        <div class="price">M420</div>
+      </div>
+    </div>
+
+    <div id="candles" class="product-grid">
+      <div class="product-card">
+        <img src="images/lavender-candle.jpg" alt="Soy Candle">
+        <h3>Lavender & Cedar Candle</h3>
+        <p>Natural soy wax, 60hr burn</p>
+        <div class="price">M340</div>
+      </div>
+      <div class="product-card">
+        <img src="images/candle-set.jpg" alt="Candle Set">
+        <h3>Seasonal Trio Set</h3>
+        <p>3 mini candles</p>
+        <div class="price">M480</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="main-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>📧 Newsletter</h4>
+      <p>Get 10% off your first order.</p>
+      <form class="newsletter-form" onsubmit="alert('Thanks for subscribing!'); return false;">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div class="footer-col">
+      <h4>📞 Contact</h4>
+      <p><i class="fas fa-phone-alt"></i> +266 6216 2859</p>
+      <p><i class="fas fa-envelope"></i> hello@joyinabox.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> All Districts</p>
+    </div>
+    <div class="footer-col">
+      <h4>🌐 Social Media</h4>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>🏢 Company Info</h4>
+      <ul class="footer-links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Joy in a Box — modern comfort, timeless design.</p>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" class="float-btn scroll-top"><i class="fas fa-arrow-up"></i></button>
+<a href="https://wa.me/18884227654" class="float-btn whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+  document.getElementById('scrollTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+
+</body>
+</html>

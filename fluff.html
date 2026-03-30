@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joy in a Box | Fluff & Snuggles</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="main-header">
+  <div class="header-container">
+    <div class="logo-center">
+      <a href="index.html" class="logo-link">Joy in a Box</a>
+    </div>
+    <div class="top-icons">
+      <a href="#"><i class="fas fa-user-circle"></i></a>
+      <a href="#"><i class="fas fa-heart"></i></a>
+      <a href="#"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+    </div>
+  </div>
+  <nav class="navbar">
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="dropdown">
+        <a href="decor.html">Décor <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown-content">
+          <li><a href="decor.html">Wall Art</a></li>
+          <li><a href="decor.html">Vases</a></li>
+          <li><a href="decor.html">Candles</a></li>
+        </ul>
+      </li>
+      <li class="dropdown">
+        <a href="madetoorder.html">Made‑To‑Order <i class="fas fa-chevron-down"></i></a>
+        <ul class="dropdown-content">
+          <li><a href="madetoorder.html">Custom Furniture</a></li>
+          <li><a href="madetoorder.html">Personalized</a></li>
+        </ul>
+      </li>
+      <li><a href="fluff.html">Fluff & Snuggles</a></li>
+      <li><a href="contact.html">Contact / About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="page">
+    <div class="hero-banner" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/fluff-hero.jpg');">
+      <div class="hero-text">
+        <h1>Fluff & Snuggles</h1>
+        <p>Cozy textiles for every corner</p>
+      </div>
+    </div>
+
+    <div class="fluff-grid">
+      <div class="fluff-card">
+        <img src="images/chunky-blanket.jpg" alt="Chunky Knit Blanket">
+        <h3>Chunky Knit Blanket</h3>
+        <p>Hand-knit, ultra-soft merino wool</p>
+        <div class="price">M1450</div>
+      </div>
+      <div class="fluff-card">
+        <img src="images/velvet-throw.jpg" alt="Velvet Throw">
+        <h3>Velvet Throw Blanket</h3>
+        <p>Luxurious velvet, fringe edges</p>
+        <div class="price">M890</div>
+      </div>
+      <div class="fluff-card">
+        <img src="images/sherpa-pillow.jpg" alt="Sherpa Pillow">
+        <h3>Sherpa Accent Pillow</h3>
+        <p>Cloud-like comfort, 20x20</p>
+        <div class="price">M550</div>
+      </div>
+      <div class="fluff-card">
+        <img src="images/wool-throw.jpg" alt="Wool Throw">
+        <h3>Herringbone Wool Throw</h3>
+        <p>Classic pattern, heirloom quality</p>
+        <div class="price">M1180</div>
+      </div>
+    </div>
+
+    <div class="info-list-section">
+      <h2>Our Textile Promise</h2>
+      <ul class="styled-list">
+        <li><i class=""></i> Ethically sourced fibers</li>
+        <li><i class=""></i> Hand-finished details</li>
+        <li><i class=""></i> Temperature-regulating fabrics</li>
+        <li><i class=""></i> Plastic-free packaging</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer class="main-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>📧 Newsletter</h4>
+      <form class="newsletter-form" onsubmit="alert('Welcome!'); return false;">
+        <input type="email" placeholder="Email" required>
+        <button>Subscribe</button>
+      </form>
+    </div>
+    <div class="footer-col">
+      <h4>📞 Contact</h4>
+      <p><i class="fas fa-phone-alt"></i> +266 6216 2859</p>
+      <p><i class="fas fa-envelope"></i> hello@joyinabox.com</p>
+    </div>
+    <div class="footer-col">
+      <h4>🌐 Social Media</h4>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>🏢 Company Info</h4>
+      <ul class="footer-links">
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Joy in a Box — cozy comfort, sustainably made.</p>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" class="float-btn scroll-top"><i class="fas fa-arrow-up"></i></button>
+<a href="https://wa.me/18884227654" class="float-btn whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+  document.getElementById('scrollTopBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+
+</body>
+</html>
